@@ -1,0 +1,56 @@
+{
+  "compilerOptions": {
+    /*
+     * TypeScript設定ファイル
+     *
+     * 学習ポイント:
+     * - TypeScriptはJavaScriptに型を追加した言語
+     * - この設定ファイルでコンパイラの動作を制御する
+     * - 厳格な型チェックにより、実行前にエラーを検出できる
+     */
+
+    /* 基本設定 */
+    "target": "ES2022",                          /* 出力するJavaScriptのバージョン */
+    "module": "commonjs",                        /* モジュールシステムの指定 */
+    "lib": ["ES2022"],                          /* 使用する組み込みライブラリ */
+
+    /* 厳格な型チェック設定 */
+    "strict": true,                              /* 全ての厳格オプションを有効化 */
+    "noImplicitAny": true,                       /* 暗黙のany型を禁止 */
+    "strictNullChecks": true,                    /* null/undefinedのチェックを厳格化 */
+    "noUnusedLocals": false,                     /* テストでは未使用変数を許可 */
+    "noUnusedParameters": false,                 /* テストでは未使用パラメータを許可 */
+
+    /* モジュール解決 */
+    "moduleResolution": "node",                  /* Node.jsスタイルのモジュール解決 */
+    "esModuleInterop": true,                     /* CommonJSモジュールとの互換性 */
+    "allowSyntheticDefaultImports": true,        /* デフォルトインポートを許可 */
+    "resolveJsonModule": true,                   /* JSONファイルのインポートを許可 */
+
+    /* 出力設定 */
+    "outDir": "./dist",                          /* コンパイル後のファイル出力先 */
+    "rootDir": "./",                             /* ソースファイルのルート */
+    "declaration": true,                         /* .d.ts型定義ファイルを生成 */
+    "declarationMap": true,                      /* 型定義のソースマップを生成 */
+    "sourceMap": true,                           /* デバッグ用ソースマップを生成 */
+
+    /* 追加設定 */
+    "skipLibCheck": true,                        /* ライブラリの型チェックをスキップ */
+    "forceConsistentCasingInFileNames": true,   /* ファイル名の大文字小文字を厳格化 */
+    "baseUrl": ".",                              /* ベースURL（相対パスの基準） */
+    "paths": {
+      "@utils/*": ["tests/utils/*"],             /* パスエイリアス設定 */
+      "@page-objects/*": ["tests/utils/page-objects/*"]
+    }
+  },
+  "include": [
+    "tests/**/*.ts",                            /* テストファイル */
+    "playwright.config.ts",                     /* Playwright設定ファイル */
+    "types/**/*.d.ts"                           /* カスタム型定義 */
+  ],
+  "exclude": [
+    "node_modules",                             /* 依存関係を除外 */
+    "dist",                                     /* 出力ディレクトリを除外 */
+    "force-app"                                 /* Salesforceソースを除外（別の設定で管理） */
+  ]
+}

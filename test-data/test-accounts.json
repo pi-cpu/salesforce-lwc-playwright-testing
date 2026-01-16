@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "Salesforce UIテスト用のテストデータ",
+  "accounts": [
+    {
+      "name": "Test Account Alpha",
+      "website": "https://alpha.example.com",
+      "phone": "03-1234-5678",
+      "industry": "Technology",
+      "description": "テスト用アカウント Alpha"
+    },
+    {
+      "name": "Test Account Beta",
+      "website": "https://beta.example.com",
+      "phone": "03-8765-4321",
+      "industry": "Finance",
+      "description": "テスト用アカウント Beta"
+    }
+  ],
+  "contacts": [
+    {
+      "firstName": "太郎",
+      "lastName": "テスト",
+      "email": "taro.test@example.com",
+      "phone": "090-1234-5678",
+      "title": "マネージャー"
+    },
+    {
+      "firstName": "花子",
+      "lastName": "テスト",
+      "email": "hanako.test@example.com",
+      "phone": "090-8765-4321",
+      "title": "エンジニア"
+    }
+  ],
+  "leads": [
+    {
+      "firstName": "一郎",
+      "lastName": "リード",
+      "company": "テスト株式会社",
+      "email": "ichiro.lead@example.com",
+      "status": "Open - Not Contacted",
+      "source": "Web"
+    }
+  ],
+  "metadata": {
+    "created": "2025-01-17",
+    "author": "V",
+    "purpose": "Playwright E2Eテスト用",
+    "notes": [
+      "本番環境では使用しないこと",
+      "テスト完了後はデータをクリーンアップすること",
+      "メールアドレスは実在しないものを使用"
+    ]
+  }
+}
